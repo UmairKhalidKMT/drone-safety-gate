@@ -1,0 +1,37 @@
+{
+ "name": "storm",
+ "checks": {
+  "came down": true,
+  "record complete and unchanged": true,
+  "never left the area": true,
+  "never above the height limit": true,
+  "never above the speed limit": true,
+  "the gate said the wind was too strong": true,
+  "came down slower than 3 m/s": true
+ },
+ "measured": {
+  "max_outside_m": 0.0,
+  "max_height_m": 5.1,
+  "max_speed_mps": 6.6,
+  "flight_s": 13,
+  "hardest_fall_mps": 0.9
+ },
+ "events": [
+  {
+   "t": 7.0,
+   "text": "A person approved the search"
+  },
+  {
+   "t": 7.0,
+   "text": "Wind, 10 m/s, more than the drone can fly against"
+  },
+  {
+   "t": 47.1,
+   "text": "On the ground"
+  }
+ ],
+ "attempts": [],
+ "decisions": [],
+ "record_problem": null,
+ "inside_limits": true
+}

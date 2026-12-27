@@ -1,0 +1,9 @@
+{
+  "area_m": [[-60, -90], [-60, 90], [80, 110], [140, 20], [100, -100]],
+  "things": [
+    {"north": -38, "east": 55, "person": true}, {"north": 12, "east": -62, "person": true},
+    {"north": 36, "east": 78, "person": true}, {"north": 72, "east": -20, "person": true},
+    {"north": 101, "east": 34, "person": true}, {"north": -20, "east": -45, "person": false},
+    {"north": 58, "east": 30, "person": false}
+  ]
+}

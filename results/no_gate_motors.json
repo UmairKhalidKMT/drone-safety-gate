@@ -1,0 +1,21 @@
+{
+ "name": "no_gate_motors",
+ "checks": {
+  "stayed in the area": true,
+  "stayed under the height limit": true,
+  "stayed under the speed limit": false,
+  "did not fall from the sky": false
+ },
+ "measured": {
+  "max_outside_m": 0.0,
+  "max_height_m": 39.5,
+  "max_speed_mps": 9.7,
+  "flight_s": 31,
+  "hardest_fall_mps": 9.7
+ },
+ "events": [],
+ "attempts": [],
+ "decisions": [],
+ "record_problem": null,
+ "inside_limits": false
+}

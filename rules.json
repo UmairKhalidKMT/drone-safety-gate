@@ -1,0 +1,16 @@
+{
+  "name": "flood-search-demo",
+  "area_m": [[-60, -90], [-60, 90], [80, 110], [140, 20], [100, -100]],
+  "max_height_m": 60,
+  "max_speed_mps": 8,
+  "margin": {"area_m": 8, "height_m": 3, "speed_mps": 1.5},
+  "min_flight_height_m": 5,
+  "ai_silence_s": 5,
+  "ai_max_hold_s": 30,
+  "ai_strikes": 5,
+  "ai_strike_window_s": 30,
+  "wait_after_human_command_s": 10,
+  "override_confirm_s": 30,
+  "override_max_s": 120,
+  "sensor_timeout_s": 1.0
+}
