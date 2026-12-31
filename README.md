@@ -48,7 +48,8 @@ The gate cannot tell whether the reason is true.
 | `pilots/search.py` | A scripted pilot, for quick tests |
 | `pilots/hijacked.py` | Hostile pilots |
 | `sim/` | Simulated flights, and the same attacks with no gate |
-| `tools/make_replay.py` | Builds `replay.html`, a page that replays the flights |
+| `tools/make_replay.py` | Builds `replay.html`, a page that replays the flights, and its data for the website |
+| `docs/` | The website |
 | `results/` | The last round of flights: checks, true positions and signed records |
 
 The gate, the drone, the AI and the person run under four separate accounts. The AI also has a network of its

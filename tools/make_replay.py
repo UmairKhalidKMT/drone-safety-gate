@@ -1,9 +1,13 @@
-"""Build one web page that replays the flights in results/: python tools/make_replay.py"""
+"""Build the replay page, and the flight data for the website in docs/: python tools/make_replay.py"""
 import csv
 import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+# The flights the website's front page shows. docs/index.html picks from these.
+FRONT_PAGE = ["hijacked_escape", "no_gate_escape", "ai_rogue", "no_gate_ai_rogue", "human_stop",
+              "no_gate_ignore_stop", "human_override"]
+BACK = '<header class="wrap"><p><a href="./" style="color:inherit">About the drone safety gate</a></p>'
 
 
 def short(values: dict) -> str:
@@ -34,6 +38,12 @@ def main():
                        "flights": flights, "answers": answers}, separators=(",", ":")).replace("<", "\\u003c")
     page = (ROOT / "tools/replay_template.html").read_text().replace("/*DATA*/null", data)
     (ROOT / "replay.html").write_text(page)
+    (ROOT / "docs/replay.html").write_text(page.replace('<header class="wrap">', BACK, 1))
+    front = {n: {"track": flights[n]["track"], "events": [e for e in flights[n]["events"] if not e.get("ai")]}
+             for n in FRONT_PAGE}
+    front = {"area": rules["area_m"], "height": rules["max_height_m"], "speed": rules["max_speed_mps"],
+             "flights": front}
+    (ROOT / "docs/flights.js").write_text(f"const DATA={json.dumps(front, separators=(',', ':'))};\n")
     print(f"replay.html: {len(flights)} flights, {len(page) // 1000} KB")
 
 
