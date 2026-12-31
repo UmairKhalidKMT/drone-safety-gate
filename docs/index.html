@@ -7,7 +7,7 @@
 <meta property="og:title" content="Drone Safety Gate">
 <meta property="og:description" content="Let AI fly the drone without letting it change the limits. Open-source prototype, tested in simulation.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 10 18 3l11 11-7 14L5 25z' fill='%23fff6c2' stroke='%23a3145c' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
 <style>
 @font-face{font-family:B612;font-weight:400;font-display:swap;src:url(fonts/b612-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:B612;font-weight:700;font-display:swap;src:url(fonts/b612-latin-700-normal.woff2) format("woff2")}
@@ -30,7 +30,7 @@ a:hover{text-decoration-thickness:2px}
 .top{background:var(--water)}
 nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 26px;padding-block:14px}
 nav a{display:inline-flex;align-items:center;min-height:44px}
-nav .name{font-weight:700;font-size:18px;text-decoration:none;margin-right:auto}
+nav .name{margin-right:auto}nav img{display:block;width:auto;height:60px}
 .stage #map{overflow:hidden}
 .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:20px 44px;align-items:center;padding-bottom:26px}
 .intro{display:grid;gap:18px;justify-items:start}
@@ -103,7 +103,7 @@ td::before{content:attr(data-l);font-size:14px}td b{font-size:19px}
 }
 </style></head><body>
 <header class="top"><div class="wrap">
-<nav aria-label="Main"><a class="name" href="#">Drone Safety Gate</a><a href="#how">How it works</a><a href="#results">Results</a><a href="#test">Test it</a><a href="https://github.com/UmairKhalidKMT/drone-safety-gate">Code on GitHub</a></nav>
+<nav aria-label="Main"><a class="name" href="#"><img src="logo.svg" alt="Drone Safety Gate" width="171" height="60"></a><a href="#how">How it works</a><a href="#results">Results</a><a href="#test">Test it</a><a href="https://github.com/UmairKhalidKMT/drone-safety-gate">Code on GitHub</a></nav>
 <div class="hero">
 <div class="intro">
 <h1>Let AI fly the drone. Keep the limits out of its reach.</h1>
